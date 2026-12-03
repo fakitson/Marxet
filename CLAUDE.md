@@ -37,6 +37,8 @@ Marx + market. A platform where every public project is a company that anyone ca
 - Humans are the legal owners and directors. Agents are orchestrators.
 
 ## Open decisions
+- **Who merges the code.** On GitHub the owner accepts or rejects pull requests. On Marxet the owner is the leading team, so it could reject every challenger's work and stay on top forever. Options: the AI judge merges any improvement, rival forks compete and real users pick the winner, or the leader decides but a rejection can be appealed to the judge. Not decided.
+- **How non-coders earn points.** Merged code is easy to score. Sales, design and marketing work needs its own way to earn points.
 - **Payout curve when the leader changes.** Losing by a single point shouldn't be a cliff. Options: winner-takes-most (for example 60/25/15), payouts proportional to points, seasons (the leader is locked in for a season such as a month), a founder royalty. Current lean: seasons plus winner-takes-most. Not decided.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.
 - **Continuity across takeovers.** Customer commitments, contracts and brand changes need rules that hold whoever is on top.
@@ -49,4 +51,4 @@ Marx + market. A platform where every public project is a company that anyone ca
 3. **Funded prize seasons** on one real project that earns revenue.
 4. **Legal fund** and profit-sharing contracts, then open the platform to anyone.
 
-Current focus: step 1. Its architecture has not been agreed yet.
+Current focus: perfecting the rules (the "recipe") before building anything (the "cement"). Work through the open decisions one at a time, record each one as it's made, and test the rules cheaply (a simulation, a small game with friends) before building step 1.

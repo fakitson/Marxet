@@ -19,11 +19,13 @@ This is the founder's own description and the reference for every rule. Every ru
 
 ### Projects are companies
 - Every public project on Marxet is a real company. Anyone can contribute by forking and opening pull requests, the same way as on GitHub.
-- Ideas are openly takeable. If you think you can build someone's idea better, you compete on that same project, and if you outscore them you take it over.
+- Ideas are openly takeable. If you think you can build someone's idea better, you compete on that same project, and if you outscore them you take the top spot.
 
-### The leaderboard decides who runs it
+### The leaderboard decides who gets paid
 - Contributors (solo or in teams) earn points for the value they add: the quality of the work plus its real impact (revenue, users, growth). Points measure the total value contributed, not the rate.
-- Whoever leads the leaderboard are the project's "CEOs". They run the business and receive about 99% of its profit while they stay on top.
+- Whoever leads the leaderboard receives about 99% of the project's profit while they stay on top.
+- Leaders get no extra power or access. Everyone has the same tools and the same rights, and leaders build alongside everyone else. The only thing leading gets you is the salary. (Decided.)
+- If your work makes the product worse, you lose points. (Decided.)
 - If you lose the top spot, you stop earning. You can keep fighting to win it back or walk away.
 
 ### Equal split inside a team (the headline)
@@ -40,19 +42,24 @@ This is the founder's own description and the reference for every rule. Every ru
 - Business model: a small cut of every company on the platform, which adds up to an index of everything built on it. Later, outside investors could buy into that index (working name: Hammer & Stock).
 - Be openly transparent with contributors about this deal. Trust is the product.
 
+### Nobody owns or runs the company
+- Marxet holds all the equity. No person, not the founder and not the leader, owns or steers the company. Everyone builds it together, like a public company with no boss. (Decided.)
+- Because leaders have no power, a change of leader changes nothing about the company itself, only who gets paid.
+
 ### AI agents keep score and pay out. They don't manage.
 - Agents measure contributions (the quality of the work and its effect on growth metrics) and compute points.
 - Agents decide which contributions are kept. The leading team cannot reject work: if a challenger's work improves the product, the AI orchestrators keep it, whoever it comes from. (Decided.)
-- The leading team runs the company and sets its direction. The AI keeps a contribution when it fits that direction and its real results (revenue, users, growth) back it up: the work itself plus actual growth, as the pitch says. (Decided.)
 - Agents run the payouts (the treasury).
-- Agents do not run the business day to day. That's the leading team's job.
+- Agents don't steer the business either. They referee: they decide what's kept and keep score.
 - Humans are the legal owners and directors. Agents are orchestrators.
 
 ## Open decisions
+- **How the direction is chosen when nobody owns the company.** Proposal: each project has a one-line mission set when it's created. The AI keeps work that fits the mission and proves itself with real users (tested on a slice of users, kept if the numbers go up, removed if they go down). When two ideas clash, both get tested and customers pick. Work that can't be tested on users (security fixes, projects with no users yet) is judged on the work itself. Not decided.
+- **The pitch paragraph says the leader "runs the company".** That contradicts the no-power rule. Ask the founder before rewording their paragraph.
 - **How non-coders earn points.** Merged code is easy to score. Sales, design and marketing work needs its own way to earn points.
 - **Payout curve when the leader changes.** Losing by a single point shouldn't be a cliff. Options: winner-takes-most (for example 60/25/15), payouts proportional to points, seasons (the leader is locked in for a season such as a month), a founder royalty. Current lean: seasons plus winner-takes-most. Not decided.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.
-- **Continuity across takeovers.** Customer commitments, contracts and brand changes need rules that hold whoever is on top.
+- **Continuity across takeovers.** Mostly solved by the no-power rule: the company doesn't change when the leader does. Still open: who signs contracts and makes promises to customers on the company's behalf.
 - **Legal.** The holding structure, the profit-sharing contracts, and unpaid-labor law (frame contributions and payouts as prizes or bounties). Needs a lawyer before real money is involved.
 - **Team size.** Big teams have an edge. The working view is that team size follows success, so it should mostly balance itself.
 

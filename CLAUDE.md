@@ -32,12 +32,14 @@ Marx + market. A platform where every public project is a company that anyone ca
 
 ### AI agents keep score and pay out. They don't manage.
 - Agents measure contributions (the quality of the work and its effect on growth metrics) and compute points.
+- Agents decide which contributions are kept. The leading team cannot reject work: if a challenger's work improves the product, the AI orchestrators keep it, whoever it comes from. (Decided.)
 - Agents run the payouts (the treasury).
 - Agents do not run the business day to day. That's the leading team's job.
 - Humans are the legal owners and directors. Agents are orchestrators.
 
 ## Open decisions
-- **Who merges the code.** On GitHub the owner accepts or rejects pull requests. On Marxet the owner is the leading team, so it could reject every challenger's work and stay on top forever. Options: the AI judge merges any improvement, rival forks compete and real users pick the winner, or the leader decides but a rejection can be appealed to the judge. Not decided.
+- **Who sets the product's direction.** Because the AI decides what's kept, it needs a definition of "better". Options: the leader writes the vision and the AI keeps work that serves it, the AI goes purely by measured results, or a mix. Not decided.
+- **How the AI decides what's kept.** Judging the work up front, shipping it and keeping it only if the numbers improve, or both. Not decided.
 - **How non-coders earn points.** Merged code is easy to score. Sales, design and marketing work needs its own way to earn points.
 - **Payout curve when the leader changes.** Losing by a single point shouldn't be a cliff. Options: winner-takes-most (for example 60/25/15), payouts proportional to points, seasons (the leader is locked in for a season such as a month), a founder royalty. Current lean: seasons plus winner-takes-most. Not decided.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.

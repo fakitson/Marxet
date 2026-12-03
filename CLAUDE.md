@@ -5,6 +5,16 @@ Marx + market. A platform where every public project is a company that anyone ca
 - Possible taglines: "Compete as teams. Earn as equals." / "Take the hill."
 - **Hammer & Stock** is reserved as the name of the future index fund (see below).
 
+## The idea in one paragraph (the north star)
+
+This is the founder's own description and the reference for every rule. Every rule should fit inside it. If a rule needs a long explanation, it's probably wrong.
+
+> Imagine GitHub, but every public project is a real company. Anyone can contribute. AI agents measure how much each person or team adds, based on the work itself and on actual growth like revenue and users. Whoever is top of the leaderboard runs the company and takes about 99% of its profits for as long as they stay on top. If someone else outbuilds them, the top spot and the money go to the new leader.
+>
+> The twist is that you can team up with as many people as you like, and everyone on the team splits the money exactly equally. There's no pay hierarchy at all. It's a capitalist skeleton with a communist heart: teams compete like companies, but nobody inside a team competes with each other.
+>
+> The platform legally owns every company and takes a small fee from each one. The winning teams get a profit-sharing deal, a bit like tenants subletting a house. Later on, outsiders could invest in an index fund of every company on the platform. It's like Y Combinator with no application process, where any idea can be taken over by whoever builds it better.
+
 ## The concept
 
 ### Projects are companies
@@ -33,13 +43,12 @@ Marx + market. A platform where every public project is a company that anyone ca
 ### AI agents keep score and pay out. They don't manage.
 - Agents measure contributions (the quality of the work and its effect on growth metrics) and compute points.
 - Agents decide which contributions are kept. The leading team cannot reject work: if a challenger's work improves the product, the AI orchestrators keep it, whoever it comes from. (Decided.)
+- The leading team runs the company and sets its direction. The AI keeps a contribution when it fits that direction and its real results (revenue, users, growth) back it up: the work itself plus actual growth, as the pitch says. (Decided.)
 - Agents run the payouts (the treasury).
 - Agents do not run the business day to day. That's the leading team's job.
 - Humans are the legal owners and directors. Agents are orchestrators.
 
 ## Open decisions
-- **Who sets the product's direction.** Because the AI decides what's kept, it needs a definition of "better". Options: the leader writes the vision and the AI keeps work that serves it, the AI goes purely by measured results, or a mix. Not decided.
-- **How the AI decides what's kept.** Judging the work up front, shipping it and keeping it only if the numbers improve, or both. Not decided.
 - **How non-coders earn points.** Merged code is easy to score. Sales, design and marketing work needs its own way to earn points.
 - **Payout curve when the leader changes.** Losing by a single point shouldn't be a cliff. Options: winner-takes-most (for example 60/25/15), payouts proportional to points, seasons (the leader is locked in for a season such as a month), a founder royalty. Current lean: seasons plus winner-takes-most. Not decided.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.

@@ -22,7 +22,10 @@ This is the founder's own description and the reference for every rule. Every ru
 - Ideas are openly takeable. If you think you can build someone's idea better, you compete on that same project, and if you outscore them you take the top spot.
 
 ### The leaderboard decides who gets paid
-- Contributors (solo or in teams) earn points for the value they add: the quality of the work plus its real impact (revenue, users, growth). Points measure the total value contributed, not the rate.
+- Contributors (solo or in teams) earn points for the value they add: the quality of the work plus its real impact (revenue, users, growth).
+- Every commit or pull request goes through the AI, which acts as the maintainer: it decides merge or no merge. Bad work can't change the company. (Decided.)
+- Many small, useful improvements keep adding points. Points scale with how much the work helps, not with the number of commits, so splitting work into tiny commits earns nothing extra.
+- It plays like a ranked ladder (think Clash Royale): casual and fun lower down, deadly serious in the top 10, where teams fight for the salary.
 - Whoever leads the leaderboard receives about 99% of the project's profit while they stay on top.
 - Leaders get no extra power or access. Everyone has the same tools and the same rights, and leaders build alongside everyone else. The only thing leading gets you is the salary. (Decided.)
 - If your work makes the product worse, you lose points. (Decided.)
@@ -50,13 +53,15 @@ This is the founder's own description and the reference for every rule. Every ru
 - Agents measure contributions (the quality of the work and its effect on growth metrics) and compute points.
 - Agents decide which contributions are kept. The leading team cannot reject work: if a challenger's work improves the product, the AI orchestrators keep it, whoever it comes from. (Decided.)
 - Agents run the payouts (the treasury).
+- **How direction is chosen (decided):** each project has a one-line mission set when it's created. The AI keeps work that fits the mission and proves itself with real users: it's tried on a slice of users, kept if revenue, users or retention go up, and removed if they go down. When two ideas clash, both get tested and customers pick. Work that can't be tested on users (security fixes, projects with no users yet) is judged on the work itself.
+- Working view (not final): sales, marketing and support are done by AI agents, and the humans competing on the ladder are builders. Revisit later.
 - Agents don't steer the business either. They referee: they decide what's kept and keep score.
 - Humans are the legal owners and directors. Agents are orchestrators.
 
 ## Open decisions
-- **How the direction is chosen when nobody owns the company.** Proposal: each project has a one-line mission set when it's created. The AI keeps work that fits the mission and proves itself with real users (tested on a slice of users, kept if the numbers go up, removed if they go down). When two ideas clash, both get tested and customers pick. Work that can't be tested on users (security fixes, projects with no users yet) is judged on the work itself. Not decided.
 - **The pitch paragraph says the leader "runs the company".** That contradicts the no-power rule. Ask the founder before rewording their paragraph.
-- **How non-coders earn points.** Merged code is easy to score. Sales, design and marketing work needs its own way to earn points.
+- **All-time points or recent points.** Earlier the founder said total points; later they said "highest rate of good commits". All-time totals let early players build a lead nobody can catch. Points over a recent window (for example a monthly season that resets, like Clash Royale) keep the top spot winnable. Not decided.
+- **How non-coders earn points.** Less urgent if AI agents do sales, marketing and support (see the working view above).
 - **Payout curve when the leader changes.** Losing by a single point shouldn't be a cliff. Options: winner-takes-most (for example 60/25/15), payouts proportional to points, seasons (the leader is locked in for a season such as a month), a founder royalty. Current lean: seasons plus winner-takes-most. Not decided.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.
 - **Continuity across takeovers.** Mostly solved by the no-power rule: the company doesn't change when the leader does. Still open: who signs contracts and makes promises to customers on the company's behalf.

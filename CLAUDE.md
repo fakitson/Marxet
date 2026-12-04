@@ -4,6 +4,8 @@ Marx + market. A platform where every public project is a company that anyone ca
 
 - Possible taglines: "Compete as teams. Earn as equals." / "Take the hill."
 - **Hammer & Stock** is reserved as the name of the future index fund (see below).
+- **Never call Marxet a game.** It's venture capital and a real business, built to make real money. It's competitive and fun, and the Clash Royale comparison is fine as an analogy, but the product is serious.
+- **Key marketing message: the pension for builders.** Build a company and you keep earning from it, even in seasons you don't win.
 
 ## The idea in one paragraph (the north star)
 
@@ -26,11 +28,13 @@ This is the founder's own description and the reference for every rule. Every ru
 - Every commit or pull request goes through the AI, which acts as the maintainer: it decides merge or no merge. Bad work can't change the company. (Decided.)
 - Many small, useful improvements keep adding points. Points scale with how much the work helps, not with the number of commits, so splitting work into tiny commits earns nothing extra. (Decided.)
 - **Seasons (decided).** Points reset at the start of every season, like Clash Royale. Whoever has the most points that season wins it. All-time totals are out, because an early lead could never be caught. Season length (a month?) and exactly how the season's profit is paid out are still open.
-- It plays like a ranked ladder (think Clash Royale): casual and fun lower down, deadly serious in the top 10, where teams fight for the salary.
+- It works like a ranked ladder (think Clash Royale): casual and fun lower down, deadly serious in the top 10, where teams fight for the salary.
 - Whoever leads the leaderboard receives about 99% of the project's profit while they stay on top.
 - Leaders get no extra power or access. Everyone has the same tools and the same rights, and leaders build alongside everyone else. The only thing leading gets you is the salary. (Decided.)
 - If your work makes the product worse, you lose points. (Decided.)
-- If you lose the top spot, you stop earning. You can keep fighting to win it back or walk away.
+- If you lose the top spot, you stop earning the salary. You can keep fighting to win it back or walk away.
+- **Lifetime points (decided).** Alongside season points, everyone has lifetime points that never reset, like Clash Royale's King Level. They belong to the person, not the team: if you join a new team, your lifetime points come with you, and the new team's season points start from zero like everyone else's.
+- **What lifetime points get you:** status (lifetime rank, seasons won, a Hall of Fame for each company), networking (finding people to team up with, invitations to events) and a share of the legacy pool, the pension for builders. They never give power over the company.
 
 ### Equal split inside a team (the headline)
 - Teams can be any size, from 1 person to a million.
@@ -61,8 +65,10 @@ This is the founder's own description and the reference for every rule. Every ru
 
 ## Open decisions
 - **The pitch paragraph says the leader "runs the company".** That contradicts the no-power rule. Ask the founder before rewording their paragraph.
-- **Recognition for long-time builders.** Seasons reset points, but someone who built the company over years should stand out. Proposal: season points decide who gets the salary now, and lifetime points never reset (like Clash Royale's King Level). Lifetime points give status (rank, seasons won, Hall of Fame) and a share of a small legacy pool, for example 90% to the season winner, 9% split among all past builders by lifetime points, 1% to Marxet. Recognition must never become power (no extra votes or access). Not decided.
-- **Team rules.** Who decides who joins or gets removed, whether rosters lock during a season (to stop two teams merging on the last day to steal the crown), whether points stay with the team when someone leaves, and how to deal with members who coast on the equal split. Next up.
+- **Legacy pool split.** The pension for builders is decided; its size isn't. Each season's profit is split between the season winner, the legacy pool (shared among everyone who ever built that company, by lifetime points) and Marxet. Examples: 90/9/1 or 95/4/1. Next up.
+- **How team work becomes lifetime points.** Proposal: a team's points are split equally among its members, the same as the money, so nobody inside a team competes for credit. Not decided.
+- **Board invitations for top builders.** The founder suggested status could get you invited to board meetings. Proposal: an advisory seat (invited and heard, but no vote), so status doesn't become power. Not decided.
+- **Team rules.** Proposed: the team votes on who joins and who's removed, rosters lock during a season (to stop two teams merging on the last day to steal the crown), season points stay with the team when someone leaves, and the team votes out members who coast. Not answered yet.
 - **How non-coders earn points.** Less urgent if AI agents do sales, marketing and support (see the working view above).
 - **Payout within a season.** Seasons are decided. Still open: does the season's winner take the whole ~99%, or is it split across the top few (for example 60/25/15)? A founder royalty is also still on the table.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.
@@ -76,4 +82,4 @@ This is the founder's own description and the reference for every rule. Every ru
 3. **Funded prize seasons** on one real project that earns revenue.
 4. **Legal fund** and profit-sharing contracts, then open the platform to anyone.
 
-Current focus: perfecting the rules (the "recipe") before building anything (the "cement"). Work through the open decisions one at a time, record each one as it's made, and test the rules cheaply (a simulation, a small game with friends) before building step 1.
+Current focus: perfecting the rules (the "recipe") before building anything (the "cement"). Work through the open decisions one at a time, record each one as it's made, and test the rules cheaply (a simulation, a small trial run with friends) before building step 1.

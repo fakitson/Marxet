@@ -24,7 +24,8 @@ This is the founder's own description and the reference for every rule. Every ru
 ### The leaderboard decides who gets paid
 - Contributors (solo or in teams) earn points for the value they add: the quality of the work plus its real impact (revenue, users, growth).
 - Every commit or pull request goes through the AI, which acts as the maintainer: it decides merge or no merge. Bad work can't change the company. (Decided.)
-- Many small, useful improvements keep adding points. Points scale with how much the work helps, not with the number of commits, so splitting work into tiny commits earns nothing extra.
+- Many small, useful improvements keep adding points. Points scale with how much the work helps, not with the number of commits, so splitting work into tiny commits earns nothing extra. (Decided.)
+- **Seasons (decided).** Points reset at the start of every season, like Clash Royale. Whoever has the most points that season wins it. All-time totals are out, because an early lead could never be caught. Season length (a month?) and exactly how the season's profit is paid out are still open.
 - It plays like a ranked ladder (think Clash Royale): casual and fun lower down, deadly serious in the top 10, where teams fight for the salary.
 - Whoever leads the leaderboard receives about 99% of the project's profit while they stay on top.
 - Leaders get no extra power or access. Everyone has the same tools and the same rights, and leaders build alongside everyone else. The only thing leading gets you is the salary. (Decided.)
@@ -60,9 +61,9 @@ This is the founder's own description and the reference for every rule. Every ru
 
 ## Open decisions
 - **The pitch paragraph says the leader "runs the company".** That contradicts the no-power rule. Ask the founder before rewording their paragraph.
-- **All-time points or recent points.** Earlier the founder said total points; later they said "highest rate of good commits". All-time totals let early players build a lead nobody can catch. Points over a recent window (for example a monthly season that resets, like Clash Royale) keep the top spot winnable. Not decided.
+- **Team rules.** Who decides who joins or gets removed, whether rosters lock during a season (to stop two teams merging on the last day to steal the crown), whether points stay with the team when someone leaves, and how to deal with members who coast on the equal split. Next up.
 - **How non-coders earn points.** Less urgent if AI agents do sales, marketing and support (see the working view above).
-- **Payout curve when the leader changes.** Losing by a single point shouldn't be a cliff. Options: winner-takes-most (for example 60/25/15), payouts proportional to points, seasons (the leader is locked in for a season such as a month), a founder royalty. Current lean: seasons plus winner-takes-most. Not decided.
+- **Payout within a season.** Seasons are decided. Still open: does the season's winner take the whole ~99%, or is it split across the top few (for example 60/25/15)? A founder royalty is also still on the table.
 - **Scoring.** What exactly counts, how to stop people gaming the judge, and publishing the rubric so people trust it.
 - **Continuity across takeovers.** Mostly solved by the no-power rule: the company doesn't change when the leader does. Still open: who signs contracts and makes promises to customers on the company's behalf.
 - **Legal.** The holding structure, the profit-sharing contracts, and unpaid-labor law (frame contributions and payouts as prizes or bounties). Needs a lawyer before real money is involved.

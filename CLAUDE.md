@@ -61,6 +61,7 @@ This is the founder's own description and the reference for every rule. Every ru
 
 ## Open decisions
 - **The pitch paragraph says the leader "runs the company".** That contradicts the no-power rule. Ask the founder before rewording their paragraph.
+- **Recognition for long-time builders.** Seasons reset points, but someone who built the company over years should stand out. Proposal: season points decide who gets the salary now, and lifetime points never reset (like Clash Royale's King Level). Lifetime points give status (rank, seasons won, Hall of Fame) and a share of a small legacy pool, for example 90% to the season winner, 9% split among all past builders by lifetime points, 1% to Marxet. Recognition must never become power (no extra votes or access). Not decided.
 - **Team rules.** Who decides who joins or gets removed, whether rosters lock during a season (to stop two teams merging on the last day to steal the crown), whether points stay with the team when someone leaves, and how to deal with members who coast on the equal split. Next up.
 - **How non-coders earn points.** Less urgent if AI agents do sales, marketing and support (see the working view above).
 - **Payout within a season.** Seasons are decided. Still open: does the season's winner take the whole ~99%, or is it split across the top few (for example 60/25/15)? A founder royalty is also still on the table.
